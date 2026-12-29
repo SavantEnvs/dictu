@@ -1,0 +1,10 @@
+project: savantenvs/dictu
+target: dictu_json
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/dictu_json/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_json
+    libfuzzer: true
+    timeout: 5

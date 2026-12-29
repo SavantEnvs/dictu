@@ -1,0 +1,7 @@
+abstract class Shape { abstract area(); }
+class Sq < Shape { init(var s) {} area() { return this.s * this.s; } }
+trait T { hi() { return "hi"; } }
+class U { use T; }
+print(Sq(3).area(), U().hi());
+enum E { A, B = 5 }
+print(E.B);

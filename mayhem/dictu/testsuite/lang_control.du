@@ -1,0 +1,5 @@
+var i = 0;
+while (i < 10) { i += 1; if (i % 2 == 0) continue; if (i > 7) break; print(i); }
+switch (i) { case 1: print("one"); case 8: print("eight"); default: print("other"); }
+def r(n) { if (n <= 1) { return 1; } return n * r(n - 1); }
+print(r(10), 2 ** 8, 7 // 2, 5 & 3, 5 | 3, 5 ^ 3, ~5, 1 << 4);

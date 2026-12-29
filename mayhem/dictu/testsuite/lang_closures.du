@@ -1,0 +1,4 @@
+def counter() { var n = 0; return def() => n += 1; }
+const c = counter();
+c(); c();
+print(c());
